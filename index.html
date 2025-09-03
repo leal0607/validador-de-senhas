@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Validador de Senhas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Validador de Senhas 🔐</h1>
+    <input type="password" id="password" placeholder="Digite sua senha" />
+    
+    <ul class="requirements">
+      <li id="length"> Mínimo 8 caracteres</li>
+      <li id="uppercase"> Letra maiúscula</li>
+      <li id="lowercase"> Letra minúscula</li>
+      <li id="number"> Número</li>
+      <li id="symbol"> Símbolo (@, #, $, etc)</li>
+    </ul>
+
+    <div class="strength">
+      Força da senha: <span id="strength-text">-</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
